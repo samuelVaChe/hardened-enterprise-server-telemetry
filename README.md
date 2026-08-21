@@ -10,4 +10,4 @@ This repository outlines the design, hardening, and deployment architecture of a
 **Architecture Ecosystem:**
 This infrastructure serves as the hosting and testing ground for the broader staging project. 
 * 💻 **[[secure-ecommerce-webapp-rbac](https://github.com/samuelVaChe/secure-ecommerce-webapp-rbac/)] repo:** The B2B web application deployed within the `/opt/greencart_app/` directory of this server.
-* 🔍 **[web-infra-vulnerability-audit] repo:** The Vulnerability Assessment and Penetration Testing (VAPT) operations executed against this server (detailed in "Vulnerability_Analysis_Report.pdf") to validate its network boundaries.
+* 🔍 **[[web-infra-vulnerability-audit](https://github.com/samuelVaChe/web-infra-vulnerability-audit)] repo:** The Vulnerability Assessment and Penetration Testing (VAPT) operations executed against this server (detailed in "Vulnerability_Analysis_Report.pdf") to validate its network boundaries.
